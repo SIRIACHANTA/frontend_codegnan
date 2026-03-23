@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .search-container {
+            display: flex;
+            align-items: center;
+            border: 2px solid black;
+            width: 40%;
+            padding: 10px 20px;
+            border-radius: 999px;
+            margin: 25% auto 0;
+            box-shadow: 8px 8px 0px black;
+        }
+
+        .search-container input {
+            flex-grow: 1;
+            border: none;
+            outline: none;
+            padding: 0 15px;
+            font-size: 16px;
+        }
+
+        .search-container i {
+            color: #5f6368;
+            cursor: pointer;
+        }
+
+        .fa-microphone {
+            margin-right: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="search-container">
+        <i class="fa-solid fa-magnifying-glass"></i> 
+        <input type="text" placeholder="Search Google or type URL">
+        <i class="fa-solid fa-microphone"></i>
+        <i class="fa-solid fa-camera"></i>
+    </div>
+</body>
+</html>

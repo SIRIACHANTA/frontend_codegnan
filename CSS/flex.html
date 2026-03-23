@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+    .parent-cointainer{
+        /* display: flex;
+        flex-direction: row;
+        gap: 15px; */
+        display: grid;
+        grid-template-columns: 30% 30% 30%;
+        grid-template-rows: 40% 40%;
+        grid-template-columns: 1fr 2fr 3fr;
+    }
+      .card-item {
+        /* width: 25%; */
+        border: 2px solid black;
+        padding: 15px;
+        text-align: center;
+      }
+      .card-item img {
+        width: 30%;
+        height: 50%;
+      }
+      .card-item button {
+        width: 60%;
+        padding: 15px;
+        background-color: goldenrod;
+        border-radius: 99px;
+      }
+      .card-item button :hover {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent-cointainer">
+      <div class="card-item">
+        <img src="mahi.jpg" alt="" />
+        <h2>mahii</h2>
+        <p>350</p>
+        <button>buy</button>
+      </div>
+      <div class="card-item">
+        <img src="mahi.jpg" alt="" />
+        <h2>mahii</h2>
+        <p>350</p>
+        <button>buy</button>
+      </div>
+      <div class="card-item">
+        <img src="mahi.jpg" alt="" />
+        <h2>mahii</h2>
+        <p>350</p>
+        <button>buy</button>
+      </div>
+    </div>
+  </body>
+</html>

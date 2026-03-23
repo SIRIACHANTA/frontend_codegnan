@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./priority.css"><!--external and internal have same priority it will override line wise-->
+    <style>
+        p{
+            background-color: red;
+        }
+        .siri{
+            background-color: blue;
+            color: plum;
+        }
+        #sai{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <p style="background-color: bisque;">helloooooooooo everyoneeeeeee</p><!--inline has most priority than external and internal-->
+    <p class="siri" id="sai">hiii</p><!--id has more priority than class-->
+</body>
+</html>

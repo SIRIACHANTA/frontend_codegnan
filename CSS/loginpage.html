@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body{
+             background: linear-gradient(to right,#40A2E7,#C72DF8);
+        }
+        .Login-container{
+            width:35%;
+            /* border:2px solid black; */
+            padding:30px;
+            margin : auto;
+            margin-top: 5%;
+            background-color: white;
+            border-radius:10px ;
+        }
+        .Login-container h1{
+            text-align:center;
+        }
+        .input-field{
+            margin-top:10px;
+            margin-bottom:5% ; 
+            border-bottom: 1px solid black;
+            padding-bottom:3%;
+        }
+        .input-field input {
+            border: none;
+            outline: none;
+        }
+        .form-field{
+            margin-bottom: 15px;
+        }
+        .forgot{
+            text-align:right;
+        }
+        .forgot a{
+            color: gray;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        .form-field button{
+            /* background-color:#43CEE2; */
+            background: linear-gradient(to left,#40A2E7,#C72DF8);
+            color: white;
+            width:100%;
+            padding:13px;
+            border-radius: 999px;
+            border: none;
+            
+        }
+        .form-center{
+            text-align: center;
+            margin-top:30px;
+        }
+        .social-media-links i{
+            /* background-color:#F14033; */
+            border-radius: 50%;
+            padding: 15px;
+        }
+        .fa-facebook-f{
+            background-color:#395999;
+        }
+        .fa-twitter{
+            background-color:#2FA0E8;
+        }
+        .fa-google{
+            background-color:#F14033;
+        }
+        .Sign-Up{
+            text-align: center;
+            margin-top: 70px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="Login-container">
+       <h1>Login</h1>
+       <div class="form-field">
+            <label for="">Username</label>
+            <div class="input-field">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Type your Username"/>
+            </div>
+
+        </div>
+
+        <div class="form-field">
+             <label for="">Password</label>
+             <div class="input-field">
+                 <i class="fa-solid fa-lock"></i>
+                 <input type="Password" placeholder="Type your Password"/>
+            </div>
+        </div>
+
+
+        <div class="form-field forgot">
+             <a href="">Forgot Password?</a>
+        </div> 
+
+        <div class="form-field">
+        <button>LOGIN</button>
+        </div>
+
+        <div>
+            <div class="form-field form-center">
+            <p> Or Signup Using</p>
+            <div class="social-media-links">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-google"></i>
+            </div>
+       </div>
+
+       <div class="form-field Sign-Up">
+           <p>Or Signup Using</p>
+           <a href="">Sign Up</a>
+        </div>
+
+    </div>
+</body>
+</html>
